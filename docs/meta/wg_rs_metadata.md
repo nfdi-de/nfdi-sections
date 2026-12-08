@@ -14,7 +14,7 @@ For research software to meet the FAIR criteria, it must be described with meani
 
 ## Resources
 
-- Working Group Charter on Zenodo: [https://zenodo.org/records/19732950](https://zenodo.org/records/19732950)
+- Working Group Charter on Zenodo: [https://doi.org/10.5281/zenodo.10036379](https://doi.org/10.5281/zenodo.10036379)
 
 ## Mailing list
 
