@@ -18,10 +18,10 @@ Section Int serves as the **central point of contact** for all matters
 concerning the establishment of the EOSC Node Germany and gives the NFDI
 community the possibility to directly support the development of the node.
 
-:::info Contact
+## Coordinators
+
 - Wilma Wolf (NFDI)
 - Ilona Lang (RWTH)
-:::
 
 ## About EOSC Node Germany
 
